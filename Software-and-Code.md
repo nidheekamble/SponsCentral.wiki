@@ -1,4 +1,4 @@
-## Software and Code: GITHUB REPOSITORY
+## GITHUB REPOSITORY
 
 The main directory consists of:
 * .git (folder)
