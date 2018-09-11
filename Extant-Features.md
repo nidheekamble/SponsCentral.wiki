@@ -1,4 +1,4 @@
-## EXTANT FEATURES
+## FUNCTIONALITIES OFFERED
 <br>
 The project currently works on a temporary database that has been created to simulate the actual working of the features present: <br>
 
